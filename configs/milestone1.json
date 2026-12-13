@@ -1,0 +1,20 @@
+{
+  "experiment": "milestone1_independent_bachelier_benchmark",
+  "parameter_provenance": "Independent fixed choices; not the paper's realized Figure 3 covariance or weights.",
+  "weights": [0.10, 0.15, 0.20, 0.10, 0.15, 0.20, 0.10],
+  "volatilities": [15.0, 18.0, 20.0, 22.0, 17.0, 24.0, 19.0],
+  "equicorrelation": 0.35,
+  "initial_forwards": [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0],
+  "strike": 110.0,
+  "time_to_maturity": 1.0,
+  "discount_factor": 1.0,
+  "state_seed": 20261205,
+  "mc_seed": 20261206,
+  "convergence_seed": 20261207,
+  "n_test_states": 32,
+  "test_state_time": 1.0,
+  "n_paths_per_state": 16384,
+  "path_counts": [1024, 4096, 16384, 65536],
+  "n_repeats": 16,
+  "batch_size": 8192
+}

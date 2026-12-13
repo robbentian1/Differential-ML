@@ -1,0 +1,32 @@
+{
+  "n_paths_per_state": 131072,
+  "seed": 71923,
+  "seconds": 2.1965505000116536,
+  "regions": [
+    "ordinary",
+    "near_coupon",
+    "near_knock_in",
+    "near_autocall",
+    "stress"
+  ],
+  "bump_sizes": {
+    "full": [
+      1,
+      1,
+      1,
+      0.004,
+      0.001
+    ],
+    "half": [
+      0.5,
+      0.5,
+      0.5,
+      0.002,
+      0.0005
+    ]
+  },
+  "method": "full discrete-path LR scores with deterministic final-principal control variate",
+  "caution": "Agreement within paired sampling tolerance is numerical evidence, not a proof of low-variance Greeks at all states.",
+  "max_paired_standardized_difference": 2.7318314240429524,
+  "torch_threads": 1
+}

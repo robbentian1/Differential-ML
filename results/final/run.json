@@ -1,0 +1,60 @@
+{
+  "result_origin": "independent synthetic research prototype; not original paper numerical results",
+  "config": {
+    "root_seed": 20261212,
+    "cases": [
+      "vanilla_d1",
+      "arithmetic_d3",
+      "geometric_d3",
+      "worst_d3",
+      "autocallable_d3",
+      "arithmetic_d1",
+      "arithmetic_d7",
+      "bachelier_d7"
+    ],
+    "seeds": [
+      11,
+      29
+    ],
+    "train_sizes": [
+      512,
+      2048
+    ],
+    "training_inner": 8,
+    "validation_states": 128,
+    "validation_inner": 256,
+    "test_states_per_region": 24,
+    "bachelier_test_states": 128,
+    "reference_paths": 32768,
+    "epochs": 100,
+    "batch_size": 256,
+    "width": 32,
+    "depth": 3,
+    "learning_rate": 0.003,
+    "differential_weight": 1.0,
+    "threads": 1,
+    "portfolio_reference_paths": 131072,
+    "greek_validation_paths": 131072
+  },
+  "config_sha256": "087e512ea33ab3afb9b900976444a0ac5cdaa1a89bca099bc98126e7fcce6f03",
+  "total_experiment_seconds": 20.327898791001644,
+  "python": "3.12.13",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "threads": 1,
+  "thread_environment": {
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "dtype": "float64",
+  "device": "cpu",
+  "validation_selection": "common validation price MSE",
+  "test_reference_paths": 32768,
+  "uncertainty": "MC-reference errors include simulation noise; standard errors saved per state",
+  "cost_scope": "Sweep shares max-size datasets; each row reports their actual cost, not an estimated small-size label time."
+}

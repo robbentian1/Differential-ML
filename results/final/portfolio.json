@@ -1,0 +1,80 @@
+{
+  "base_state": [
+    100.0,
+    100.0,
+    100.0,
+    0.25,
+    0.03
+  ],
+  "base_reference_value": -439.411318278993,
+  "base_reference_gradient": [
+    3.676109885261609,
+    -2.062655030590313,
+    -2.108348158887444,
+    1003.8799217752628,
+    235.15586130525344
+  ],
+  "reference_seconds_all_scenarios": 0.4545054999907734,
+  "n_paths_per_instrument_scenario": 131072,
+  "seed": 883721,
+  "proposed_trade": {
+    "quantity": 3,
+    "multiplier": 100,
+    "instrument": "worst-of put",
+    "value_change": 50.15563820485514,
+    "gradient_change": [
+      -0.6126556958264603,
+      -0.6199051123650281,
+      -0.6109312128235675,
+      206.04245235639326,
+      -234.5048403057903
+    ],
+    "new_book_value": -389.2556800741379
+  },
+  "hedges": [
+    {
+      "hedge": "stocks_only",
+      "quantities": [
+        -3.6761098852616096,
+        2.0626550305903133,
+        2.1083481588874444
+      ],
+      "residual_gradient": [
+        -4.440892098500626e-16,
+        4.440892098500626e-16,
+        4.440892098500626e-16,
+        1003.8799217752628,
+        235.15586130525344
+      ],
+      "scaled_risk_before": 68.85334709105246,
+      "scaled_risk_after": 50.19399608876314,
+      "premium_cash_outlay": 49.489330421614795,
+      "assumed_transaction_cost": 0.3923556537369684,
+      "bound": 250.0,
+      "rate_risk_targeted": false
+    },
+    {
+      "hedge": "stocks_and_call",
+      "quantities": [
+        11.259856765870522,
+        2.06265503059031,
+        2.1083481588874444,
+        -25.95614908471697
+      ],
+      "residual_gradient": [
+        -2.6645352591003757e-15,
+        -2.6645352591003757e-15,
+        4.440892098500626e-16,
+        0.0,
+        -979.0904843781959
+      ],
+      "scaled_risk_before": 68.85334709105246,
+      "scaled_risk_after": 3.794299872214038e-14,
+      "premium_cash_outlay": 1263.735676105064,
+      "assumed_transaction_cost": 1.0311044886145835,
+      "bound": 250.0,
+      "rate_risk_targeted": false
+    }
+  ],
+  "limitations": "New issues at valuation time only; scenarios are not return forecasts. LR autocall Greeks have reported sampling noise. Hedge uses reference first-order risk, continuous sizes, bounded positions and illustrative costs; no dynamic/realized performance claim."
+}

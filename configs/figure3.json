@@ -1,0 +1,21 @@
+{
+  "root_seed": 20261212,
+  "cases": ["bachelier_d7"],
+  "seeds": [11, 29],
+  "train_sizes": [1024, 65536],
+  "training_inner": 1,
+  "validation_states": 1024,
+  "validation_inner": 1024,
+  "test_states_per_region": 128,
+  "bachelier_test_states": 1024,
+  "reference_paths": 1,
+  "epochs": 150,
+  "batch_size": 1024,
+  "width": 20,
+  "depth": 4,
+  "learning_rate": 0.003,
+  "differential_weight": 1.0,
+  "threads": 1,
+  "portfolio_reference_paths": 131072,
+  "greek_validation_paths": 131072
+}

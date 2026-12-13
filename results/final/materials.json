@@ -1,0 +1,10 @@
+{
+  "seconds": 1.133956958001363,
+  "wins": {
+    "price_rmse": 8,
+    "delta_rmse": 8,
+    "vega_rmse": 6
+  },
+  "neural_fits": 64,
+  "scope": "fixed synthetic experiment; two seeds are descriptive"
+}

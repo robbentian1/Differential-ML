@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+.ipynb_checkpoints/
+.jupyter/
+.cache/
+tmp/
+.Rhistory
+results/**/validation_preview.html
+
+# Private class roster and local secrets
+groups.csv
+**/groups.csv
+.env
+.env.*
+.aws/
+*.pem
+*.key

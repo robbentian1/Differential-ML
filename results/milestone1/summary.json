@@ -1,0 +1,240 @@
+{
+  "result_origin": "independent milestone-1 run; not published paper results",
+  "config": {
+    "experiment": "milestone1_independent_bachelier_benchmark",
+    "parameter_provenance": "Independent fixed choices; not the paper's realized Figure 3 covariance or weights.",
+    "weights": [
+      0.1,
+      0.15,
+      0.2,
+      0.1,
+      0.15,
+      0.2,
+      0.1
+    ],
+    "volatilities": [
+      15.0,
+      18.0,
+      20.0,
+      22.0,
+      17.0,
+      24.0,
+      19.0
+    ],
+    "equicorrelation": 0.35,
+    "initial_forwards": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "strike": 110.0,
+    "time_to_maturity": 1.0,
+    "discount_factor": 1.0,
+    "state_seed": 20261205,
+    "mc_seed": 20261206,
+    "convergence_seed": 20261207,
+    "n_test_states": 32,
+    "test_state_time": 1.0,
+    "n_paths_per_state": 16384,
+    "path_counts": [
+      1024,
+      4096,
+      16384,
+      65536
+    ],
+    "n_repeats": 16,
+    "batch_size": 8192
+  },
+  "resolved_correlation": [
+    [
+      1.0,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35
+    ],
+    [
+      0.35,
+      1.0,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35
+    ],
+    [
+      0.35,
+      0.35,
+      1.0,
+      0.35,
+      0.35,
+      0.35,
+      0.35
+    ],
+    [
+      0.35,
+      0.35,
+      0.35,
+      1.0,
+      0.35,
+      0.35,
+      0.35
+    ],
+    [
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      1.0,
+      0.35,
+      0.35
+    ],
+    [
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      1.0,
+      0.35
+    ],
+    [
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      1.0
+    ]
+  ],
+  "annual_covariance": [
+    [
+      225.0000000000001,
+      94.4999999999999,
+      104.99999999999989,
+      115.49999999999989,
+      89.24999999999991,
+      125.99999999999989,
+      99.74999999999991
+    ],
+    [
+      94.4999999999999,
+      324.0,
+      126.0,
+      138.59999999999997,
+      107.09999999999998,
+      151.2,
+      119.69999999999999
+    ],
+    [
+      104.99999999999989,
+      126.0,
+      400.0,
+      153.9999999999999,
+      118.99999999999983,
+      167.9999999999999,
+      132.99999999999991
+    ],
+    [
+      115.49999999999989,
+      138.59999999999997,
+      153.9999999999999,
+      483.9999999999999,
+      130.89999999999995,
+      184.79999999999987,
+      146.2999999999999
+    ],
+    [
+      89.24999999999991,
+      107.09999999999998,
+      118.99999999999983,
+      130.89999999999995,
+      288.99999999999994,
+      142.7999999999999,
+      113.04999999999993
+    ],
+    [
+      125.99999999999989,
+      151.2,
+      167.9999999999999,
+      184.79999999999987,
+      142.7999999999999,
+      575.9999999999999,
+      159.5999999999999
+    ],
+    [
+      99.74999999999991,
+      119.69999999999999,
+      132.99999999999991,
+      146.2999999999999,
+      113.04999999999993,
+      159.5999999999999,
+      361.0
+    ]
+  ],
+  "basket_normal_volatility": 13.283034291907851,
+  "base_analytic_price": 1.733761434334824,
+  "price_rmse_across_test_states": 0.04486640758240693,
+  "greek_rmse": null,
+  "greek_status": "deferred to milestone 2; no pathwise or autograd labels yet",
+  "training_sample_size": null,
+  "test_state_count": 32,
+  "mc_paths_per_test_state": 16384,
+  "analytic_seconds_all_test_states": 4.9458001740276814e-05,
+  "mc_seconds_all_test_states": 0.020463168009882793,
+  "empirical_ci95_coverage_fraction": 1.0,
+  "runtime_scope": "wall time; MC includes RNG, simulation, payoff and reduction; no warmup",
+  "python": "3.12.13",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "torch": "2.15.0",
+    "pytest": "9.2.0",
+    "nbclient": "0.11.0"
+  },
+  "reproducibility": "seeds and float64 fixed; runtimes and cross-platform roundoff may vary",
+  "convergence": [
+    {
+      "n_paths": 1024,
+      "n_repeats": 16,
+      "price_rmse": 0.14242581498336232,
+      "mean_error": -0.04567206104280863,
+      "mean_reported_se": 0.13451060639849502,
+      "mean_mc_seconds": 6.417706026695669e-05
+    },
+    {
+      "n_paths": 4096,
+      "n_repeats": 16,
+      "price_rmse": 0.07220348098590589,
+      "mean_error": 0.026654880526175484,
+      "mean_reported_se": 0.06954193892451613,
+      "mean_mc_seconds": 0.00018616649958858034
+    },
+    {
+      "n_paths": 16384,
+      "n_repeats": 16,
+      "price_rmse": 0.030367618481938842,
+      "mean_error": -0.012067303134564583,
+      "mean_reported_se": 0.03430466045406083,
+      "mean_mc_seconds": 0.0006355493769660825
+    },
+    {
+      "n_paths": 65536,
+      "n_repeats": 16,
+      "price_rmse": 0.014026874331976004,
+      "mean_error": 0.00836654684039001,
+      "mean_reported_se": 0.017307191289644044,
+      "mean_mc_seconds": 0.002514072937628953
+    }
+  ]
+}

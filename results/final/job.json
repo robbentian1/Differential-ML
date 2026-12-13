@@ -1,0 +1,4 @@
+{
+  "wall_seconds_all_computational_stages": 23.19959779099736,
+  "scope": "Greek validation, training sweep, portfolio and optional-method checks; excludes material generation and notebook execution"
+}

@@ -1,0 +1,557 @@
+{
+  "vanilla_d1": {
+    "test_states": [
+      20261213,
+      20261214,
+      20261215
+    ],
+    "reference_shocks": 20261222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20262322,
+        "validation_state_seed": 20262323,
+        "label_seed": 20262324,
+        "validation_label_seed": 20262325,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20262502,
+        "validation_state_seed": 20262503,
+        "label_seed": 20262504,
+        "validation_label_seed": 20262505,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      }
+    ],
+    "contract": {
+      "kind": "vanilla",
+      "option": "call",
+      "strike": 100,
+      "maturity": 1.0,
+      "asset": 0,
+      "weights": [
+        1.0
+      ],
+      "references": [
+        100.0
+      ]
+    },
+    "covariance_or_correlation": [
+      [
+        1.0
+      ]
+    ]
+  },
+  "arithmetic_d3": {
+    "test_states": [
+      20361213,
+      20361214,
+      20361215
+    ],
+    "reference_shocks": 20361222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20362322,
+        "validation_state_seed": 20362323,
+        "label_seed": 20362324,
+        "validation_label_seed": 20362325,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20362502,
+        "validation_state_seed": 20362503,
+        "label_seed": 20362504,
+        "validation_label_seed": 20362505,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      }
+    ],
+    "contract": {
+      "kind": "arithmetic",
+      "option": "call",
+      "strike": 100,
+      "maturity": 1.0,
+      "asset": 0,
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "references": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    "covariance_or_correlation": [
+      [
+        1.0,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        1.0,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        1.0
+      ]
+    ]
+  },
+  "geometric_d3": {
+    "test_states": [
+      20461213,
+      20461214,
+      20461215
+    ],
+    "reference_shocks": 20461222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20462322,
+        "validation_state_seed": 20462323,
+        "label_seed": 20462324,
+        "validation_label_seed": 20462325,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20462502,
+        "validation_state_seed": 20462503,
+        "label_seed": 20462504,
+        "validation_label_seed": 20462505,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      }
+    ],
+    "contract": {
+      "kind": "geometric",
+      "option": "call",
+      "strike": 100,
+      "maturity": 1.0,
+      "asset": 0,
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "references": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    "covariance_or_correlation": [
+      [
+        1.0,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        1.0,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        1.0
+      ]
+    ]
+  },
+  "worst_d3": {
+    "test_states": [
+      20561213,
+      20561214,
+      20561215
+    ],
+    "reference_shocks": 20561222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20562322,
+        "validation_state_seed": 20562323,
+        "label_seed": 20562324,
+        "validation_label_seed": 20562325,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20562502,
+        "validation_state_seed": 20562503,
+        "label_seed": 20562504,
+        "validation_label_seed": 20562505,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      }
+    ],
+    "contract": {
+      "kind": "worst",
+      "option": "put",
+      "strike": 1,
+      "maturity": 1.0,
+      "asset": 0,
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "references": [
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    "covariance_or_correlation": [
+      [
+        1.0,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        1.0,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        1.0
+      ]
+    ]
+  },
+  "autocallable_d3": {
+    "test_states": [
+      20661213,
+      20661214,
+      20661215
+    ],
+    "reference_shocks": 20661222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20662322,
+        "validation_state_seed": 20662323,
+        "label_seed": 20662324,
+        "validation_label_seed": 20662325,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20662502,
+        "validation_state_seed": 20662503,
+        "label_seed": 20662504,
+        "validation_label_seed": 20662505,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      }
+    ],
+    "contract": {
+      "references": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "times": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "notional": 100.0,
+      "autocall_barrier": 1.0,
+      "coupon_barrier": 0.7,
+      "coupon_rate": 0.08,
+      "knock_in_barrier": 0.6,
+      "memory": false,
+      "knock_in": "terminal"
+    },
+    "covariance_or_correlation": [
+      [
+        1.0,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        1.0,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        1.0
+      ]
+    ]
+  },
+  "arithmetic_d1": {
+    "test_states": [
+      20761213,
+      20761214,
+      20761215
+    ],
+    "reference_shocks": 20761222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20762322,
+        "validation_state_seed": 20762323,
+        "label_seed": 20762324,
+        "validation_label_seed": 20762325,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20762502,
+        "validation_state_seed": 20762503,
+        "label_seed": 20762504,
+        "validation_label_seed": 20762505,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      }
+    ],
+    "contract": {
+      "kind": "arithmetic",
+      "option": "call",
+      "strike": 100,
+      "maturity": 1.0,
+      "asset": 0,
+      "weights": [
+        1.0
+      ],
+      "references": [
+        100.0
+      ]
+    },
+    "covariance_or_correlation": [
+      [
+        1.0
+      ]
+    ]
+  },
+  "arithmetic_d7": {
+    "test_states": [
+      20861213,
+      20861214,
+      20861215
+    ],
+    "reference_shocks": 20861222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20862322,
+        "validation_state_seed": 20862323,
+        "label_seed": 20862324,
+        "validation_label_seed": 20862325,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20862502,
+        "validation_state_seed": 20862503,
+        "label_seed": 20862504,
+        "validation_label_seed": 20862505,
+        "labelled_states": 2048,
+        "inner_paths": 8
+      }
+    ],
+    "contract": {
+      "kind": "arithmetic",
+      "option": "call",
+      "strike": 100,
+      "maturity": 1.0,
+      "asset": 0,
+      "weights": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "references": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    "covariance_or_correlation": [
+      [
+        1.0,
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        1.0,
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        1.0,
+        0.35,
+        0.35,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        0.35,
+        1.0,
+        0.35,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        1.0,
+        0.35,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        1.0,
+        0.35
+      ],
+      [
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        0.35,
+        1.0
+      ]
+    ]
+  },
+  "bachelier_d7": {
+    "test_states": [
+      20961213,
+      20961214,
+      20961215
+    ],
+    "reference_shocks": 20961222,
+    "training": [
+      {
+        "model_seed": 11,
+        "state_seed": 20962322,
+        "validation_state_seed": 20962323,
+        "label_seed": 20962324,
+        "validation_label_seed": 20962325,
+        "labelled_states": 2048,
+        "inner_paths": 1
+      },
+      {
+        "model_seed": 29,
+        "state_seed": 20962502,
+        "validation_state_seed": 20962503,
+        "label_seed": 20962504,
+        "validation_label_seed": 20962505,
+        "labelled_states": 2048,
+        "inner_paths": 1
+      }
+    ],
+    "contract": null,
+    "covariance_or_correlation": [
+      [
+        225.0000000000001,
+        94.4999999999999,
+        104.99999999999989,
+        115.49999999999989,
+        89.24999999999991,
+        125.99999999999989,
+        99.74999999999991
+      ],
+      [
+        94.4999999999999,
+        324.0,
+        126.0,
+        138.59999999999997,
+        107.09999999999998,
+        151.2,
+        119.69999999999999
+      ],
+      [
+        104.99999999999989,
+        126.0,
+        400.0,
+        153.9999999999999,
+        118.99999999999983,
+        167.9999999999999,
+        132.99999999999991
+      ],
+      [
+        115.49999999999989,
+        138.59999999999997,
+        153.9999999999999,
+        483.9999999999999,
+        130.89999999999995,
+        184.79999999999987,
+        146.2999999999999
+      ],
+      [
+        89.24999999999991,
+        107.09999999999998,
+        118.99999999999983,
+        130.89999999999995,
+        288.99999999999994,
+        142.7999999999999,
+        113.04999999999993
+      ],
+      [
+        125.99999999999989,
+        151.2,
+        167.9999999999999,
+        184.79999999999987,
+        142.7999999999999,
+        575.9999999999999,
+        159.5999999999999
+      ],
+      [
+        99.74999999999991,
+        119.69999999999999,
+        132.99999999999991,
+        146.2999999999999,
+        113.04999999999993,
+        159.5999999999999,
+        361.0
+      ]
+    ]
+  }
+}
